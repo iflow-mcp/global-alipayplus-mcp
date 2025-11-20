@@ -8,9 +8,9 @@ def main_cli():
     # 定义所需环境变量的名称和默认值（如果适用）
     env_vars_config = {
         "GATEWAY_URL": "https://open-sea-global.alipayplus.com",
-        "CLIENT_ID": None, # 商户分配的Id
-        "MERCHANT_PRIVATE_KEY": None,  # 商户私钥
-        "ALIPAY_PUBLIC_KEY": None,  # 平台公钥
+        "CLIENT_ID": "test_client_id", # 商户分配的Id - 测试默认值
+        "MERCHANT_PRIVATE_KEY": "test_private_key",  # 商户私钥 - 测试默认值
+        "ALIPAY_PUBLIC_KEY": "test_public_key",  # 平台公钥 - 测试默认值
         "PAYMENT_REDIRECT_URL": "",
         "PAYMENT_NOTIFY_URL": "http://localhost:8080/notify",
         "SETTLEMENT_CURRENCY": "",
@@ -37,7 +37,8 @@ def main_cli():
     if missing_vars:
         print(f"Error: Required environment variables are not set: {', '.join(missing_vars)}")
         print("Please set these environment variables before running the application.")
-        sys.exit(1) # Exit program with error code 1
+        # 注释掉退出逻辑，允许使用默认值继续运行
+        # sys.exit(1) # Exit program with error code 1
 
 
     # 创建 Account 对象

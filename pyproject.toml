@@ -11,7 +11,7 @@ members = ["example"]
 
 
 [project]
-name = "ant-intl-alipayplus-mcp"
+name = "iflow-mcp_ant-intl-alipayplus-mcp"
 version = "1.0.1"
 description = "A Model Context Protocol (MCP) compatible server that integrates Ant International's AlipayPlus payment APIs, enabling AI assistants to handle payment and refund operations seamlessly."
 readme = "README.md"
